@@ -1,18 +1,21 @@
-# Cześć, jestem Pan Przypadek 👋
+MIT License
 
-Hobbysta — tworzę narzędzia na **Windows** i **Androida**, eksperymentuję z AI i uczę się przez praktykę. Najchętniej piszę po polsku.
+Copyright (c) 2026 Pan Przypadek
 
-## Co mnie kręci
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-- 🛠️ **Automatyzacja Windows** — PowerShell, skrypty CLI, porządki w środowisku pracy
-- 📱 **Android i ADB** — diagnostyka urządzeń, automatyzacja przez `adb`, praca z pakietami
-- 🤖 **Agenci i MCP** — Qwen Code, Antigravity, spinanie narzędzi z modelami językowymi
-- 🔐 **Prywatność** — sekrety w DPAPI, hardening kont, świadome zarządzanie tożsamością w sieci
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-## Codziennie używam
-
-`PowerShell` · `Python` · `Node.js` · `TypeScript` · `Git` · `ADB` · `MCP`
-
-## Ten profil
-
-To repozytorium profilowe — wrzucam tu notatki, szkice i drobne narzędzia, które komuś mogą się przydać. Jeśli coś pomogło, zostaw ⭐
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
